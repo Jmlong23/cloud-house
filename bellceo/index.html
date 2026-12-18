@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0b1c1e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="《敲钟吧！CEO》手机横屏第一人称试玩版：白天经营旧物时光铺，亲手收银、做单、补货、清洁，把旧铺做进交易所。">
+  <link rel="icon" href="data:,">
+  <title>敲钟吧！CEO · 从雨天旧铺到上市钟声</title>
+</head>
+<body>
+  <div id="game">
+    <canvas id="stage" aria-label="旧物时光铺第一人称三维画面"></canvas>
+    <div id="cinemaBars" aria-hidden="true"><i></i><i></i></div>
+    <div id="hud">
+      <div class="brand-mini" aria-label="敲钟吧！CEO"><span>敲钟吧！</span><b>CEO</b></div>
+      <div class="time-pill"><span id="dayLabel">第 1 营业日</span><i></i><span id="clockLabel">09:00</span></div>
+      <div class="hud-meters">
+        <div class="meter cash" title="现金"><span class="m-ico">¥</span><span id="cashLabel">500</span></div>
+        <div class="meter fans" title="粉丝"><span class="m-ico fans-ico">♥</span><span id="fansLabel">0</span></div>
+      </div>
+      <div class="hud-spacer"></div>
+      <button id="soundBtn" class="round-btn" type="button" aria-label="声音开关" title="声音开关"><span id="soundIcon">♪</span></button>
+      <button id="menuBtn" class="round-btn" type="button" aria-label="暂停与设置" title="暂停（Esc）"><span>≡</span></button>
+    </div>
+
+    <aside id="goalCard" aria-label="今日目标">
+      <button id="goalHead" class="goal-head" type="button" aria-expanded="true">
+        <span class="goal-kicker">今日目标</span>
+        <span id="goalCount" class="goal-count">0 / 3</span>
+        <span id="goalChevron" class="goal-chevron">▾</span>
+      </button>
+      <div id="goalBody" class="goal-body">
+        <div id="goalRows"></div>
+        <div id="goalBonus" class="goal-bonus"></div>
+      </div>
+    </aside>
+
+    <div id="ticketHud" class="ticket-hud" role="status" aria-live="polite"></div>
+
+    <div id="reticle" aria-hidden="true">
+      <i class="reticle-dot"></i>
+      <span id="focusLabel" class="reticle-label"></span>
+    </div>
+
+    <div id="workBar" class="work-bar" role="status" aria-live="polite">
+      <div class="work-top"><span id="workLabel">工作中</span><b id="workPct">0%</b></div>
+      <div class="work-track"><i id="workFill"></i></div>
+    </div>
+
+    <div id="actions" class="actions" aria-label="情境动作"></div>
+    <div id="joystick" class="joystick" aria-label="行走摇杆">
+      <div class="joy-arrows" aria-hidden="true"><span>▲</span><span>▶</span><span>▼</span><span>◀</span></div>
+      <div id="joyKnob" class="joy-knob"></div>
+    </div>
+    <div id="lookHint" class="look-hint">在左半屏空白处滑动，可转动视角</div>
+    <div id="tradeFeed" class="trade-feed" aria-hidden="true"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="overlay" class="overlay hidden" role="dialog" aria-modal="true"></div>
+    <div id="fatal" class="hidden"></div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

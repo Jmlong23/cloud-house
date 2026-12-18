@@ -18,3 +18,16 @@ desktop.ini
 .idea/
 .vscode/
 *.log
+
+# 新版 TS 工程：依赖、构建产物、缓存与本地测试产物不入库
+bellceo/node_modules/
+bellceo/dist/
+bellceo/.vite/
+bellceo/coverage/
+bellceo/*.tsbuildinfo
+bellceo/playwright-report/
+bellceo/test-results/
+shots/
+release/
+.chrome-test/
+.edge-test/

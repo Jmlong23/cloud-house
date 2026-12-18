@@ -1,0 +1,27 @@
+{
+  "name": "ring-the-bell-ceo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "敲钟吧！CEO — 手机横屏第一人称日间门店经营试玩版",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "node tests/e2e-playthrough.mjs",
+    "test:smoke": "node tests/responsive-smoke.mjs && node tests/visual-smoke.mjs"
+  },
+  "dependencies": {
+    "three": "^0.149.0",
+    "xstate": "^5.20.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.149.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.0"
+  }
+}
