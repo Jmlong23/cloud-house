@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640">
+<defs>
+<g id="cloud">
+<path fill="#def5fe" d="M4 81Q1 55 37 54C37 28 57 9 92 21C120-21 184 9 185 46Q212 32 227 62Q262 64 256 83Q245 97 11 89Z"/>
+<path fill="#fffefa" d="M4 78Q0 48 38 51C40 21 62 5 92 18C121-23 185 2 187 41Q212 30 227 59Q253 55 257 81Q242 66 213 72Q202 45 179 65C160 43 123 45 116 68Q88 59 70 76Q48 60 4 78"/>
+</g>
+<path id="bird" stroke="#287ca5" stroke-width="3.5" d="M0 0q9-1 16 8Q21-2 33-5" fill="none" stroke-linecap="round"/>
+</defs>
+<use href="#cloud" transform="translate(64 68) scale(.5)" opacity=".82"/>
+<use href="#cloud" transform="translate(610 65) scale(.26)" opacity=".72"/>
+<use href="#cloud" transform="translate(812 125) scale(.66)" opacity=".82"/>
+<use href="#cloud" transform="translate(384 260) scale(.42)" opacity=".48"/>
+<use href="#bird" x="715" y="206"/><use href="#bird" transform="translate(770 236) scale(.62)"/>
+<use href="#bird" transform="translate(174 333) scale(.72)"/>
+<use href="#cloud" transform="translate(42 376) scale(1.38)"/>
+<use href="#cloud" transform="translate(708 332) scale(.98)"/>
+<use href="#cloud" transform="translate(560 537) scale(.68)" opacity=".7"/>
+<use href="#cloud" transform="translate(155 564) scale(.68)" opacity=".78"/>
+</svg>

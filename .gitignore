@@ -1,0 +1,11 @@
+# 本地下载与验证产物，不进入仓库
+downloads/
+output/
+
+# 系统与编辑器临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.log
