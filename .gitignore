@@ -7,6 +7,9 @@ _pack/
 create-app.json
 bind-main.json
 qr.json
+create-oldshop.json
+bind-oldshop.json
+qr-oldshop.json
 
 # 系统与编辑器临时文件
 Thumbs.db
