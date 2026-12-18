@@ -2,6 +2,12 @@
 downloads/
 output/
 
+# 上传平台的打包工作目录与临时请求体
+_pack/
+create-app.json
+bind-main.json
+qr.json
+
 # 系统与编辑器临时文件
 Thumbs.db
 desktop.ini
