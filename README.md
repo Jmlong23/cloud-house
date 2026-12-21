@@ -40,3 +40,7 @@ taptap-cli test-qr-code --dev-id 588812 --app-id 1177699 --data '{"package_id":8
 ```
 
 `cloud-house.zip`（根目录直接放 index.html）会被平台拒绝，仅用于本地双击试玩。开发者中心：<https://developer.taptap.cn/v3/588812/app/1177699/store/update>
+
+## 许可
+
+本项目以 [MIT License](LICENSE) 开源。图标素材来自 lucide，许可见 `game/lucide-LICENSE.txt`。
